@@ -1,0 +1,40 @@
+{
+  "name": "stylewise-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:e2e": "start-server-and-test 'npm run dev' http://localhost:3001 'jest -c jest.config.e2e.js tests/auth.test.js'"
+  },
+  "dependencies": {
+    "@pinecone-database/pinecone": "^6.1.2",
+    "@supabase/supabase-js": "^2.56.0",
+    "@tailwindcss/forms": "^0.5.10",
+    "lucide-react": "^0.541.0",
+    "next": "15.5.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "replicate": "^1.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@testing-library/jest-dom": "^6.8.0",
+    "autoprefixer": "^10.4.17",
+    "css-loader": "^7.1.2",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "postcss": "^8.4.35",
+    "postcss-loader": "^8.1.1",
+    "puppeteer": "^24.17.0",
+    "start-server-and-test": "^2.0.13",
+    "style-loader": "^4.0.0",
+    "tailwindcss": "^3.4.1"
+  }
+}
